@@ -1,0 +1,48 @@
+.header {
+    padding: 20px 0;
+}
+
+.header__wrapper {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+.header__logo-link {
+    justify-self: flex-start;
+}
+
+.header__logo-link:hover {
+    filter: sepia(0.3);
+}
+
+.header__top-banks-link {
+    justify-self: flex-end;
+    display: flex;
+    align-items: center;
+}
+
+.header__top-banks-link:hover .header__top-banks-desc {
+    color: rgb(51, 86, 215);
+}
+
+.header__top-banks-content {
+    display: flex;
+    flex-direction: column;
+    margin: 0 4px 0 0;
+    text-align: right;
+}
+
+.header__top-banks-label {
+    margin: 0 0 4px;
+    color: rgb(119, 123, 135);
+    font-size: 14px;
+    line-height: 16px;
+}
+
+.header__top-banks-desc {
+    margin: 0;
+    color: rgb(168, 172, 183);
+    font-size: 14px;
+    line-height: 16px;
+}

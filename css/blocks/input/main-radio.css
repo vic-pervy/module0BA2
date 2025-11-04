@@ -1,0 +1,87 @@
+.main-radio {
+    position: relative;
+    display: flex;
+}
+
+.main-radio__label {
+    padding: 0 0 0 30px;
+    color: rgb(30, 34, 46);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.main-radio__label::before {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 20px;
+    height: 20px;
+    border: 1px solid rgb(205, 207, 222);
+    border-radius: 50%;
+    content: "";
+}
+
+.main-radio__field:hover+.main-radio__label::before {
+    border-color: rgb(51, 86, 215);
+}
+
+.main-radio__field:focus-visible+.main-radio__label::before {
+    border-color: rgb(160, 180, 255);
+}
+
+.main-radio__field:active+.main-radio__label::before {
+    border-color: rgb(113, 135, 214);
+}
+
+.main-radio__field:checked+.main-radio__label::before {
+    background-color: rgb(71, 107, 240);
+}
+
+.main-radio--invalid>.main-radio__label::before {
+    border-color: rgb(246, 81, 75);
+}
+
+.main-radio--invalid>.main-radio__field:hover+.main-radio__label::before {
+    border-color: rgb(255, 37, 29);
+}
+
+.main-radio--invalid>.main-radio__field:focus-visible+.main-radio__label::before {
+    border-color: rgb(250, 113, 109);
+}
+
+.main-radio--invalid>.main-radio__field:active+.main-radio__label::before {
+    border-color: rgb(246, 81, 75);
+}
+
+.main-radio--invalid>.main-radio__field:checked+.main-radio__label::before {
+    background-color: rgb(255, 54, 64);
+}
+
+.main-radio__label::after {
+    display: none;
+    position: absolute;
+    left: 6px;
+    top: 50%;
+    transform: translateY(-50%);
+    width: 8px;
+    height: 8px;
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    content: "";
+}
+
+.main-radio__field:checked+.main-radio__label::after {
+    display: block;
+}
+
+.main-radio__field:checked:focus-visible+.main-radio__label::after {
+    background-color: rgb(202, 202, 202);
+}
+
+.main-radio__field:checked:active+.main-radio__label::after {
+    background-color: rgb(241, 241, 241);
+}

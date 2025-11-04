@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Вход - Газпромбанк Бизнес-Онлайн</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__wrapper">
+        <a class="header__logo-link" href="/" aria-label="Логотип кампании Газпром">
+          <svg class="header__logo-icon" width="203" height="50" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#logo-icon"></use>
+          </svg>
+        </a>
+        <a class="header__top-banks-link" href="#">
+          <p class="header__top-banks-content">
+            <span class="header__top-banks-label">Топ-3 лучших банков для&nbsp;корпоративных клиентов</span>
+            <span class="header__top-banks-desc">По&nbsp;версии Markswebb</span>
+          </p>
+          <svg class="header__top-banks-icon" width="56" height="56" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#markswebb-icon"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="auth">
+      <div class="container">
+        <h1 class="visually-hidden">Страница входа</h1>
+        <div class="auth__wrapper">
+          <form class="auth-login-form auth__form" action="#" method="POST">
+            <div class="auth__block-main">
+              <fieldset class="auth-login-form__fieldset">
+                <legend class="auth-login-form__title auth__title">Вход в&nbsp;ГПБ Бизнес-онлайн</legend>
+                <div class="main-input main-input--invalid main-input--has-icon">
+                  <input class="main-input__field" type="text" id="loginInput" name="login" required>
+                  <label class="main-input__label" for="loginInput" data-text="Логин"></label>
+                  <svg class="main-input__icon" width="24" height="24" aria-hidden="true">
+                    <use xlink:href="images/fields-sprite.svg#account-icon"></use>
+                  </svg>
+                  <p class="main-input__error-text">Неверный логин</p>
+                </div>
+                <div class="main-input main-input--has-icon">
+                  <input class="main-input__field" type="password" id="pwdInput" name="password" required>
+                  <label class="main-input__label" for="pwdInput" data-text="Пароль"></label>
+                  <svg class="main-input__icon" width="24" height="24" aria-hidden="true">
+                    <use xlink:href="images/fields-sprite.svg#pwd-icon"></use>
+                  </svg>
+                  <p class="main-input__error-text">Неверный пароль</p>
+                </div>
+              </fieldset>
+              <button class="auth-login-form__login-btn btn" type="submit">Войти</button>
+              <a class="auth-login-form__forgot-link link" href="forgot-data.html">Забыли логин или&nbsp;пароль?</a>
+            </div>
+            <div class="auth__block-bottom">
+              <span class="auth-login-form__auth-login-form__gpb-link-text">Войти с&nbsp;помощью:</span>
+              <a class="auth-login-form__gpb-link link link--third" href="forgot-data.html">
+                <svg class="auth-login-form__gpb-link-icon" width="32" height="32" aria-hidden="true">
+                  <use xlink:href="images/main-sprite.svg#gbp-icon"></use>
+                </svg>
+                <span class="auth-login-form__auth-login-form__gpb-link-text">ЭТП ГПБ</span>
+              </a>
+            </div>
+          </form>
+          <a class="auth__register-link link link--secondary" href="registration.html">Зарегистрироваться</a>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__wrapper">
+        <a class="footer__tel-link link link--third" href="tel:88001001189">
+          <svg class="footer__icon-tel" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#tel-icon"></use>
+          </svg>
+          <span class="footer__tel-text">8&nbsp;800&nbsp;100&nbsp;11&nbsp;89</span>
+        </a>
+        <a class="footer__telegram-link link link--third" href="tel:88001001189">
+          <svg class="footer__telegram-icon" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#telegram-icon"></use>
+          </svg>
+          <span class="footer__telegram-text">Написать в&nbsp;Telegram</span>
+        </a>
+        <p class="footer__copy">
+          ©&nbsp;2024&nbsp;Банк&nbsp;ГПБ&nbsp;(АО) Генеральная лицензия Банка&nbsp;России&nbsp;№354
+        </p>
+        <a href="#" class="footer__privacy-link link link--third">
+          Политика обработки персональных данных
+        </a>
+        <button class="footer__day-night-link link link--third">
+          <span class="footer__day-night-text">Светлая тема</span>
+          <svg class="footer__day-night-icon" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#day-night-icon"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

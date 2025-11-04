@@ -1,0 +1,31 @@
+/* Global */
+/* ------------------------------------ */
+
+@import "global/fonts.css";
+@import "global/reboot.css";
+@import "global/container.css";
+@import "global/visually-hidden.css";
+
+/* Blocks */
+/* ------------------------------------ */
+
+/* Control */
+@import "blocks/btn.css";
+@import "blocks/link.css";
+@import "blocks/input/main-checkbox.css";
+@import "blocks/input/main-input.css";
+@import "blocks/input/main-radio.css";
+
+/* Elementss */
+@import "blocks/lists/round-numeric-list.css";
+
+/* Pages */
+@import "blocks/auth/auth.css";
+@import "blocks/auth/auth-back-btn.css";
+@import "blocks/auth/auth-login-form.css";
+@import "blocks/auth/auth-forgot-form.css";
+@import "blocks/auth/auth-register-form.css";
+
+/* Main */
+@import "blocks/header.css";
+@import "blocks/footer.css";

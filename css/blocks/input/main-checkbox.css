@@ -1,0 +1,97 @@
+.main-checkbox {
+    position: relative;
+    display: flex;
+}
+
+.main-checkbox__label {
+    padding: 0 0 0 30px;
+    color: rgb(30, 34, 46);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    cursor: pointer;
+    user-select: none;
+}
+
+.main-checkbox__label::before {
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 20px;
+    height: 20px;
+    border: 1px solid rgb(205, 207, 222);
+    border-radius: 4px;
+    content: "";
+}
+
+.main-checkbox__error-text {
+    display: none;
+    margin: 8px 0 0;
+    padding: 0;
+    color: rgb(246, 81, 75);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 14px;
+}
+
+.main-checkbox--invalid>.main-checkbox__error-text {
+    display: block;
+}
+
+.main-checkbox__field:hover+.main-checkbox__label::before {
+    border-color: rgb(51, 86, 215);
+}
+
+.main-checkbox__field:focus-visible+.main-checkbox__label::before {
+    border-color: rgb(160, 180, 255);
+}
+
+.main-checkbox__field:active+.main-checkbox__label::before {
+    border-color: rgb(113, 135, 214);
+}
+
+.main-checkbox__field:checked+.main-checkbox__label::before {
+    background-color: rgb(71, 107, 240);
+}
+
+.main-checkbox--invalid>.main-checkbox__label::before {
+    border-color: rgb(246, 81, 75);
+}
+
+.main-checkbox--invalid>.main-checkbox__field:hover+.main-checkbox__label::before {
+    border-color: rgb(255, 37, 29);
+}
+
+.main-checkbox--invalid>.main-checkbox__field:focus-visible+.main-checkbox__label::before {
+    border-color: rgb(250, 113, 109);
+}
+
+.main-checkbox--invalid>.main-checkbox__field:active+.main-checkbox__label::before {
+    border-color: rgb(246, 81, 75);
+}
+
+.main-checkbox--invalid>.main-checkbox__field:checked+.main-checkbox__label::before {
+    background-color: rgb(255, 54, 64);
+}
+
+.main-checkbox__icon {
+    display: none;
+    position: absolute;
+    left: 4px;
+    top: 4px;
+    border-radius: 50%;
+    color: rgb(255, 255, 255);
+    pointer-events: none;
+}
+
+.main-checkbox__field:checked~.main-checkbox__icon {
+    display: block;
+}
+
+.main-checkbox__field:checked:focus-visible~.main-checkbox__icon {
+    color: rgb(202, 202, 202);
+}
+
+.main-checkbox__field:checked:active~.main-checkbox__icon {
+    color: rgb(241, 241, 241);
+}

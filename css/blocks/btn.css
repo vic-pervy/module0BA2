@@ -1,0 +1,44 @@
+.btn {
+    display: block;
+    padding: 0;
+    border: none;
+    border-radius: 60px;
+    background-color: transparent;
+    background-color: rgb(71, 107, 240);
+    color: rgb(255, 255, 255);
+    padding: 14px 36px;
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    cursor: pointer;
+}
+
+.btn:not(:disabled):hover {
+    background-color: rgb(51, 86, 215);
+}
+
+.btn:not(:disabled):active {
+    background-color: rgb(90, 122, 238);
+}
+
+.btn:focus-visible {
+    background-color: rgb(33, 67, 193);
+}
+
+.btn:disabled {
+    background-color: rgb(219, 223, 235);
+    cursor: default;
+}
+
+.btn2 {
+    display: block;
+    padding: 0;
+    border: 1px solid rgba(25, 25, 239, 0.4);
+    border-radius: 60px;
+    background-color: transparent;
+    color: rgba(25, 25, 239, 0.4);
+    padding: 11px 36px;
+    font-size: 14px;
+    line-height: 125%;
+    cursor: pointer;
+}

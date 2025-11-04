@@ -1,0 +1,40 @@
+.round-numeric-list {
+    display: flex;
+    flex-direction: column;
+    gap: 32px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+    counter-reset: my-list-counter;
+}
+
+.round-numeric-list__item {
+    position: relative;
+    display: flex;
+    align-items: center;
+    padding-left: 30px;
+    min-height: 40px;
+    margin: 0;
+    padding: 0 0 0 60px;
+    color: rgb(30, 34, 46);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.round-numeric-list__item::before {
+    counter-increment: my-list-counter;
+    content: counter(my-list-counter);
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    color: rgb(79, 106, 232);
+    font-weight: 400;
+    font-size: 18px;
+    line-height: 40px;
+    text-align: center;
+}

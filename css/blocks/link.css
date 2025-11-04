@@ -1,0 +1,31 @@
+.link {
+    color: rgb(30, 34, 46);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+    text-decoration: none;
+}
+
+.link:hover {
+    color: rgba(51, 86, 215);
+}
+
+.link:focus-visible {
+    text-decoration: underline;
+}
+
+.link--secondary {
+    color: rgb(71, 107, 240);
+}
+
+.link--secondary:hover {
+    color: rgba(51, 86, 215);
+}
+
+.link--third {
+    color: rgb(126, 125, 135);
+}
+
+.link--third:hover {
+    color: rgb(51, 86, 215);
+}

@@ -1,0 +1,156 @@
+.auth-register-form {
+    display: grid;
+    grid-template-columns: auto 500px;
+    gap: 80px;
+}
+
+.auth-register-form__block {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    gap: 32px;
+    margin-bottom: 12px;
+}
+
+.auth-register-form__block-secondary {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: flex-start;
+}
+
+/* Form */
+.auth-register-form__title {
+    margin: 0 0 20px;
+}
+
+.auth-register-form__grid {
+    display: grid;
+    grid-template-columns: repeat(2, 1fr);
+    gap: 12px 10px;
+    margin: 0;
+    padding: 0;
+    list-style: none;
+}
+
+.auth-register-form__item {
+    grid-column: span 2;
+    padding: 0;
+}
+
+.auth-register-form__item--size-s {
+    grid-column: unset;
+}
+
+.auth-register-form__captcha-fieldset,
+.auth-register-form__fieldset {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 0 20px;
+    padding: 0;
+    border: none;
+}
+
+.auth-register-form__radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 28px 32px;
+    border: 1px solid rgba(205, 207, 222, 0.5);
+    border-radius: 12px;
+}
+
+.auth-register-form__login-btn {
+    align-self: stretch;
+    margin: 0 0 24px;
+}
+
+.auth-register-form__captcha-fieldset {
+    margin: 0 0 24px;
+}
+
+.auth-register-form__captcha-title {
+    display: flex;
+    flex-direction: row;
+    justify-content: space-between;
+    align-items: center;
+    width: 100%;
+    margin: 0;
+    color: rgb(143, 147, 159);
+    font-weight: 400;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.auth-register-form__captcha-btn {
+    position: relative;
+    width: 16px;
+    height: 16px;
+    margin: 0;
+    padding: 0;
+    border: none;
+    background-color: transparent;
+    color: #8F939F;
+    cursor: pointer;
+}
+
+.auth-register-form__captcha-btn::before {
+    position: absolute;
+    top: 50%;
+    left: 50%;
+    width: 200%;
+    height: 200%;
+    transform: translate(-50%, -50%);
+    content: "";
+}
+
+.auth-register-form__captcha-btn:not(:disabled):hover {
+    color: rgb(71, 107, 240);
+}
+
+.auth-register-form__captcha-btn:not(:disabled):focus-visible {
+    color: rgb(71, 107, 240);
+}
+
+.auth-register-form__captcha-wrapper {
+    position: relative;
+    display: flex;
+    border: 1px solid rgb(205, 207, 222);
+    border-radius: 8px;
+    margin: 8px 0 0;
+    padding: 0;
+    background-color: transparent;
+    height: 44px;
+    width: 100%;
+    cursor: pointer;
+}
+
+.auth-register-form__captcha-wrapper:focus-visible {
+    outline: 2px solid rgb(25, 25, 239, 0.4);
+    outline-offset: 4px;
+    border-radius: 20px;
+}
+
+.auth-register-form__captcha-img {
+    position: absolute;
+    top: 0;
+    left: 50%;
+    transform: translateX(-50%);
+    height: 100%;
+    width: auto;
+}
+
+/* Secondary */
+.auth-register-form__list-title {
+    margin: 0 0 32px;
+    color: rgb(30, 34, 46);
+    font-weight: 400;
+    font-size: 24px;
+    line-height: 28px;
+}
+
+.auth-register-form__list {
+    color: rgb(30, 34, 46);
+}

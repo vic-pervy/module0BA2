@@ -1,0 +1,187 @@
+<!DOCTYPE html>
+<html lang="ru">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta http-equiv="X-UA-Compatible" content="ie=edge">
+  <link rel="stylesheet" href="css/normalize.css">
+  <link rel="stylesheet" href="css/style.css">
+  <title>Регистрация - Газпромбанк Бизнес-Онлайн</title>
+</head>
+
+<body>
+  <header class="header">
+    <div class="container">
+      <div class="header__wrapper">
+        <a class="header__logo-link" href="/" aria-label="Логотип кампании Газпром">
+          <svg class="header__logo-icon" width="203" height="50" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#logo-icon"></use>
+          </svg>
+        </a>
+        <a class="header__top-banks-link" href="#">
+          <p class="header__top-banks-content">
+            <span class="header__top-banks-label">Топ-3 лучших банков для&nbsp;корпоративных клиентов</span>
+            <span class="header__top-banks-desc">По&nbsp;версии Markswebb</span>
+          </p>
+          <svg class="header__top-banks-icon" width="56" height="56" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#markswebb-icon"></use>
+          </svg>
+        </a>
+      </div>
+    </div>
+  </header>
+  <main>
+    <section class="auth">
+      <div class="container">
+        <h1 class="visually-hidden">Страница регистрации</h1>
+        <div class="auth-register-form auth__wrapper">
+          <div class="auth-register-form__block">
+            <form class="auth__form" action="#" method="POST">
+              <div class="auth__block-main">
+                <fieldset class="auth-register-form__fieldset">
+                  <legend class="auth-register-form__title auth__title">Регистрация</legend>
+                  <ul class="auth-register-form__grid">
+                    <li class="auth-register-form__item">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="surname" name="surname">
+                        <label class="main-input__label" for="surname" data-text="Фамилия"></label>
+                        <p class="main-input__error-text">Неверная фамилия</p>
+                      </div>
+                    </li>
+
+                    <li class="auth-register-form__item auth-register-form__item--size-s">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="name" name="name">
+                        <label class="main-input__label" for="name" data-text="Имя"></label>
+                        <p class="main-input__error-text">Неверное имя</p>
+                      </div>
+                    </li>
+                    <li class="auth-register-form__item auth-register-form__item--size-s">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="lastname" name="lastname">
+                        <label class="main-input__label" for="lastname" data-text="Отчество"></label>
+                        <p class="main-input__error-text">Неверное отчество</p>
+                      </div>
+                    </li>
+
+                    <li class="auth-register-form__item">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="login" name="login" required>
+                        <label class="main-input__label" for="login" data-text="Логин"></label>
+                        <p class="main-input__error-text">Неверный логин</p>
+                      </div>
+                    </li>
+                    <li class="auth-register-form__item">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="pwd" name="pwd" required>
+                        <label class="main-input__label" for="pwd" data-text="Пароль"></label>
+                        <p class="main-input__error-text">Неверный пароль</p>
+                      </div>
+                    </li>
+                    <li class="auth-register-form__item">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="tel" name="tel" placeholder="+7 (ХХХ) ХХХ-ХХ-ХХ">
+                        <label class="main-input__label" for="tel" data-text="Телефон"></label>
+                        <p class="main-input__error-text">Неверный телефон</p>
+                      </div>
+                    </li>
+                    <li class="auth-register-form__item">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="email" name="email" required>
+                        <label class="main-input__label" for="email" data-text="Email"></label>
+                        <p class="main-input__error-text">Неверная почта</p>
+                      </div>
+                    </li>
+                  </ul>
+                </fieldset>
+
+                <fieldset class="auth-register-form__captcha-fieldset">
+                  <legend class="auth-register-form__captcha-title auth__title">
+                    <span>Код с&nbsp;картинки</span>
+                    <button class="auth-register-form__captcha-btn" type="button" aria-label="Обновить картинку">
+                      <svg width="16" height="16" aria-hidden="true">
+                        <use xlink:href="images/main-sprite.svg#refresh-icon"></use>
+                      </svg>
+                    </button>
+                  </legend>
+                  <ul class="auth-register-form__grid">
+                    <li class="auth-register-form__item auth-register-form__item--size-s">
+                      <div class="main-input">
+                        <input class="main-input__field" type="text" id="captcha" name="login" required>
+                        <p class="main-input__error-text">Неверная каптча</p>
+                      </div>
+                    </li>
+                    <li class="auth-register-form__item auth-register-form__item--size-s">
+                      <button class="auth-register-form__captcha-wrapper" type="button" aria-label="Обновить картинку">
+                        <img class="auth-register-form__captcha-img" src="images/captcha.png" alt="Каптча" height="44" width="124">
+                      </button>
+                    </li>
+                  </ul>
+                </fieldset>
+
+                <button class="auth-register-form__login-btn btn" type="submit">Продолжить</button>
+
+                <div class="main-checkbox">
+                  <input type="checkbox" class="main-checkbox__field visually-hidden" id="recoveryRadio2" name="recoveryMethod" value="login">
+                  <label for="recoveryRadio2" class="main-checkbox__label">Согласен на&nbsp;обработку и&nbsp;передачу <a href="#" class="link link--secondary">персональных данных</a></label>
+                  <svg class="main-checkbox__icon" width="12" height="12" aria-hidden="true">
+                    <use xlink:href="images/fields-sprite.svg#checkbox-icon"></use>
+                  </svg>
+                  <p class="main-checkbox__error-text">Необходимо согласие</p>
+                </div>
+              </div>
+            </form>
+            <a class="auth-register-form__gpb-link link link--secondary" href="registration.html">Войти в&nbsp;ГПБ Бизнес-онлайн</a>
+          </div>
+          <div class="auth-register-form__block-secondary">
+            <h2 class="auth-register-form__list-title">ГПБ Бизнес ID — один для всех</h2>
+            <ul class="auth-register-form__list round-numeric-list">
+              <li class="round-numeric-list__item">
+                Единая учетная запись для работы с&nbsp;продуктами и&nbsp;сервисами, предоставляемыми группой Банк ГПБ (АО) и&nbsp;партнёрами
+              </li>
+              <li class="round-numeric-list__item">
+                Возможность одновременной работы с&nbsp;несколькими продуктами без необходимости переходить из&nbsp;одной системы в&nbsp;другую
+              </li>
+              <li class="round-numeric-list__item">
+                Гарантия защиты Ваших персональных данных
+              </li>
+            </ul>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+  <footer class="footer">
+    <div class="container">
+      <div class="footer__wrapper">
+        <a class="footer__tel-link link link--third" href="tel:88001001189">
+          <svg class="footer__icon-tel" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#tel-icon"></use>
+          </svg>
+          <span class="footer__tel-text">8&nbsp;800&nbsp;100&nbsp;11&nbsp;89</span>
+        </a>
+        <a class="footer__telegram-link link link--third" href="tel:88001001189">
+          <svg class="footer__telegram-icon" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#telegram-icon"></use>
+          </svg>
+          <span class="footer__telegram-text">Написать в&nbsp;Telegram</span>
+        </a>
+        <p class="footer__copy">
+          ©&nbsp;2024&nbsp;Банк&nbsp;ГПБ&nbsp;(АО) Генеральная лицензия Банка&nbsp;России&nbsp;№354
+        </p>
+        <a href="#" class="footer__privacy-link link link--third">
+          Политика обработки персональных данных
+        </a>
+        <button class="footer__day-night-link link link--third">
+          <span class="footer__day-night-text">Светлая тема</span>
+          <svg class="footer__day-night-icon" width="20" height="20" aria-hidden="true">
+            <use xlink:href="images/main-sprite.svg#day-night-icon"></use>
+          </svg>
+        </button>
+      </div>
+    </div>
+  </footer>
+</body>
+
+</html>

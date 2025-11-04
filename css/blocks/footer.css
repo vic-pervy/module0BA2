@@ -1,0 +1,54 @@
+.footer {
+    padding: 28px 0;
+}
+
+.footer__wrapper {
+    display: grid;
+    grid-template-columns: 142px 192px 383px 261px 1fr;
+    align-items: flex-start;
+    gap: 24px;
+    color: rgb(173, 175, 186);
+}
+
+.footer__day-night-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 8px;
+    margin: 0 0 0 auto;
+    border: none;
+    padding: 0;
+    background-color: transparent;
+    font-size: 16px;
+    line-height: 20px;
+    cursor: pointer;
+}
+
+.asd {
+    additive-symbols: -moz-element(additive-symbols);
+}
+
+.footer__privacy-link,
+.footer__copy,
+.footer__tel-link,
+.footer__telegram-link,
+.footer__day-night-link {
+    display: flex;
+    align-items: center;
+    gap: 8px;
+    min-height: 20px;
+    margin: 0;
+    font-size: 16px;
+    line-height: 20px;
+}
+
+.footer__day-night-link {
+    margin-left: auto;
+}
+
+.footer__privacy-link,
+.footer__copy {
+    margin: 0;
+    font-size: 12px;
+    line-height: 14px;
+}

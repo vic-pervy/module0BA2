@@ -1,0 +1,25 @@
+.auth-forgot-form__title {
+    margin: 0 0 32px;
+}
+
+.auth-forgot-form__fieldset {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+    margin: 0 0 28px;
+    padding: 0;
+    border: none;
+}
+
+.auth-forgot-form__radio-group {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    padding: 28px 32px;
+    border: 1px solid rgba(205, 207, 222, 0.5);
+    border-radius: 12px;
+}
+
+.auth-forgot-form__login-btn {
+    align-self: stretch;
+}

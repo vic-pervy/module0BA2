@@ -1,0 +1,40 @@
+.auth-back-btn {
+    position: absolute;
+    top: 22px;
+    left: 0;
+    transform: translateX(-50%);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    width: 40px;
+    height: 40px;
+    border-radius: 50%;
+    background-color: rgb(255, 255, 255);
+    box-shadow: 2px 2px 20px 0px rgba(16, 26, 59, 0.1);
+    cursor: pointer;
+}
+
+.auth-back-btn__icon {
+    color: rgb(30, 34, 46);
+}
+
+.auth-back-btn:not(:disabled):hover>.auth-back-btn__icon {
+    color: rgb(71, 107, 240);
+}
+
+.auth-back-btn:not(:disabled):focus-visible>.auth-back-btn__icon {
+    color: rgb(71, 107, 240);
+}
+
+.auth-back-btn:not(:disabled):active {
+    background-color: rgb(248, 249, 255);
+}
+
+.auth-back-btn:disabled {
+    background-color: rgb(219, 223, 235);
+    cursor: default;
+}
+
+.auth-back-btn:disabled>.auth-back-btn__icon {
+    color: rgb(119, 124, 155);
+}

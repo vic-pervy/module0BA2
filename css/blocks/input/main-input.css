@@ -1,0 +1,134 @@
+.main-input {
+    position: relative;
+    display: flex;
+    flex-direction: column;
+    margin-top: 8px;
+}
+
+.main-input__field {
+    border: 1px solid rgb(205, 207, 222);
+    border-radius: 8px;
+    color: rgba(30, 34, 46, 1);
+    height: 44px;
+    width: 100%;
+    margin: 0;
+    padding: 10px;
+    color: rgb(30, 34, 46);
+}
+
+.main-input__field::placeholder {
+    color: rgb(143, 147, 159);
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+/* label */
+.main-input__label {
+    position: absolute;
+    left: 12px;
+    top: -8px;
+    padding: 0 4px;
+    color: rgb(143, 147, 159);
+    user-select: none;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+    z-index: 1;
+}
+
+.main-input__label::after {
+    position: relative;
+    content: attr(data-text);
+}
+
+.main-input__label::before {
+    position: absolute;
+    left: 0;
+    top: 50%;
+    transform: translateY(-25%);
+    width: 100%;
+    height: 2px;
+    background-color: rgb(27, 21, 21);
+    background-color: rgb(255, 255, 255);
+    content: '';
+    z-index: -1;
+}
+
+/* icon */
+.main-input--has-icon>.main-input__field {
+    padding-right: 40px;
+}
+
+.main-input--has-icon>.main-input__icon {
+    position: absolute;
+    top: 10px;
+    right: 16px;
+    pointer-events: none;
+    color: rgb(143, 147, 159);
+    pointer-events: none;
+}
+
+/* error */
+.main-input__error-text {
+    display: none;
+    margin: 8px 0 0;
+    padding: 0;
+    color: rgb(246, 81, 75);
+    font-weight: 400;
+    font-size: 12px;
+    line-height: 14px;
+}
+
+/* events */
+.main-input__field:hover {
+    border-color: rgb(51, 86, 215);
+}
+
+.main-input__field:hover~.main-input__icon {
+    color: rgb(51, 86, 215);
+}
+
+.main-input__field:focus-visible {
+    border-color: rgb(51, 86, 215);
+}
+
+.main-input__field:focus-visible~.main-input__icon {
+    color: rgb(51, 86, 215);
+}
+
+.main-input__field:read-only:focus-visible {
+    outline: 2px solid rgb(25, 25, 239, 0.4);
+    outline-offset: 4px;
+    border-radius: 20px;
+}
+
+/* error */
+.main-input--invalid>.main-input__error-text {
+    display: block;
+}
+
+.main-input--invalid>.main-input__field {
+    border-color: rgb(249, 196, 194);
+    background-color: rgb(255, 251, 251);
+}
+
+.main-input--invalid>.main-input__icon {
+    color: rgb(249, 196, 194);
+}
+
+.main-input--invalid .main-input__field:hover {
+    border-color: rgb(250, 178, 175);
+}
+
+.main-input--invalid .main-input__field:hover~.main-input__icon {
+    color: rgb(250, 178, 175);
+}
+
+.main-input--invalid .main-input__field:focus-visible {
+    border-color: rgb(199, 146, 144);
+}
+
+.main-input--invalid .main-input__field:focus-visible~.main-input__icon {
+    color: rgb(199, 146, 144);
+}

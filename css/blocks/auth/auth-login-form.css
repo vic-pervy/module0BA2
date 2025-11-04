@@ -1,0 +1,39 @@
+.auth-login-form {
+    margin: 0 0 32px;
+}
+
+.auth-login-form__title {
+    margin: 0 0 20px;
+}
+
+/* Top */
+.auth-login-form__fieldset {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+    margin: 0 0 24px;
+    padding: 0;
+    border: none;
+}
+
+.auth-login-form__login-btn {
+    margin-bottom: 24px;
+}
+
+.auth-login-form__forgot-link {
+    align-self: center;
+}
+
+/* Bottom */
+.auth-login-form__gpb-link {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-weight: 400;
+    font-size: 14px;
+    line-height: 16px;
+}
+
+.auth-login-form__gpb-link-icon {
+    margin-right: 8px;
+}
